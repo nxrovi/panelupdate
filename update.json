@@ -1,6 +1,6 @@
 {
     "panel": "true",
-    "bios": "false",
+    "bios": "true",
     "bypassv1": "true",
     "bypassv2": "true"
 }
